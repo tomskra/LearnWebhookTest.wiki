@@ -24,6 +24,6 @@ Has only 4 pins. How can transfer with 3.0? USB 3.0 need 4+5=9 pins.
 
 Correct Just usb2
 View More
-
+sadfasdf
 
 test test
