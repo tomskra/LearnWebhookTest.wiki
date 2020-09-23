@@ -16,6 +16,9 @@ View More
 For iOS is?
 
 yes it is type c
+
+
+Testing Webhook
 View More
 Has only 4 pins. How can transfer with 3.0? USB 3.0 need 4+5=9 pins.
 
